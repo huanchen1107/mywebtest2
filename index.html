@@ -1,76 +1,213 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>My Personal Page</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f4;
-            margin: 0;
-            padding: 0;
-            color: #333;
-        }
-        header {
-            background-color: #0078D7;
-            color: white;
-            padding: 20px;
-            text-align: center;
-        }
-        main {
-            max-width: 800px;
-            margin: 30px auto;
-            background: white;
-            padding: 20px;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-        }
-        img.profile {
-            width: 150px;
-            border-radius: 50%;
-            margin: 0 auto;
-            display: block;
-        }
-        h1 {
-            text-align: center;
-        }
-        p {
-            line-height: 1.6;
-        }
-        footer {
-            text-align: center;
-            padding: 15px;
-            font-size: 0.9em;
-            color: #666;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <title>Professor Huan Chen — AWIN Lab @ NCHU</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      background: #f9f9f9;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header {
+      background-color: #005c99;
+      color: white;
+      padding: 30px 0;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    header p {
+      margin-top: 8px;
+      font-size: 1.2em;
+    }
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    .profile-img {
+      width: 180px;
+      border-radius: 50%;
+      display: block;
+      margin: 0 auto 20px auto;
+    }
+    h2 {
+      border-bottom: 2px solid #005c99;
+      padding-bottom: 6px;
+      margin-top: 40px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+    }
+    table th, table td {
+      border: 1px solid #ddd;
+      padding: 8px;
+    }
+    table th {
+      background: #eef5fb;
+      text-align: left;
+    }
+    ul {
+      list-style: disc inside;
+      margin: 10px 0;
+      padding-left: 20px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      color: #666;
+      border-top: 1px solid #ddd;
+      background: #f0f0f0;
+    }
+    a {
+      color: #005c99;
+    }
+  </style>
 </head>
 <body>
 
-    <header>
-        <h1>Hello, I'm [Your Name]</h1>
-        <p>Welcome to my personal page!</p>
-    </header>
+  <header>
+    <h1>Huan Chen (陳煥)</h1>
+    <p>Associate Professor, Department of Computer Science & Engineering, National Chung Hsing University</p>
+  </header>
 
-    <main>
-        <img src="https://via.placeholder.com/150" alt="Profile Picture" class="profile">
-        <h2>About Me</h2>
-        <p>
-            I'm a passionate individual who loves learning new things, exploring technology, and building cool stuff on the web.
-            Whether it's coding, design, or solving everyday problems, I enjoy the creative process.
-        </p>
+  <main>
+    <img src="https://via.placeholder.com/180" alt="Professor Huan Chen" class="profile-img">
 
-        <h2>Contact</h2>
-        <ul>
-            <li>Email: yourname@example.com</li>
-            <li>GitHub: <a href="https://github.com/yourusername" target="_blank">yourusername</a></li>
-            <li>LinkedIn: <a href="https://linkedin.com/in/yourprofile" target="_blank">yourprofile</a></li>
-        </ul>
-    </main>
+    <section id="education">
+      <h2>Education</h2>
+      <ul>
+        <li>Ph.D. in Electrical Engineering, University of Southern California, USA, 2002</li>
+        <li>M.S. in Electrical Engineering, National Tsing Hua University, Taiwan, 1995</li>
+        <li>B.S. in Electrical Engineering, National Tsing Hua University, Taiwan, 1993</li>
+      </ul>
+    </section>
 
-    <footer>
-        &copy; 2025 Your Name. All rights reserved.
-    </footer>
+    <section id="professional-experience">
+      <h2>Professional Experience & Academic Appointments</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Institution / Organization</th>
+            <th>Role / Position</th>
+            <th>Period</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>National Chung Hsing University, Dept. of CS & Engineering</td>
+            <td>Associate Professor</td>
+            <td>From 2012 – present</td>
+          </tr>
+          <tr>
+            <td>National Chung Cheng University, Dept. of EE</td>
+            <td>Faculty Member</td>
+            <td>Feb 2002 – Feb 2012</td>
+          </tr>
+          <tr>
+            <td>InterVideo Inc., Summitec Co., Xitec Inc.</td>
+            <td>Software Engineer / Intern</td>
+            <td>1997 – 2001 (summers & internships)</td>
+          </tr>
+          <!-- You can add more rows from his CV as needed -->
+        </tbody>
+      </table>
+    </section>
+
+    <section id="research-interests">
+      <h2>Research Interests</h2>
+      <p>
+        His principal research areas include:
+      </p>
+      <ul>
+        <li>Wireless Networks & Radio Resource Management</li>
+        <li>Body Area Networks / Wireless Sensor Networks</li>
+        <li>Embedded Systems & IoT Applications</li>
+        <li>Network Security</li>
+        <li>Android & Cloud-based Applications</li>
+      </ul>
+    </section>
+
+    <section id="teaching">
+      <h2>Courses Taught</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Course Code</th>
+            <th>Course Name</th>
+            <th>Location / Time</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>3311</td>
+            <td>AIoT Applications & Implementation</td>
+            <td>S821 / 2234</td>
+          </tr>
+          <tr>
+            <td>6651 / 7764</td>
+            <td>Deep Reinforcement Learning</td>
+            <td>S821 / 3234 / S821 / 3ABC</td>
+          </tr>
+          <tr>
+            <td>2292</td>
+            <td>Linear Algebra</td>
+            <td>AT242 / 1234</td>
+          </tr>
+          <tr>
+            <td>6679</td>
+            <td>IoT Data Analysis & Applications</td>
+            <td>S821 / 3234</td>
+          </tr>
+          <tr>
+            <td>7716</td>
+            <td>IoT Applications & Data Analysis</td>
+            <td>S821 / 3ABC</td>
+          </tr>
+          <tr>
+            <td>7972</td>
+            <td>Artificial Intelligence & Information Security</td>
+            <td>U318 / 1ABC</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="publications">
+      <h2>Publications & Google Scholar</h2>
+      <p>
+        For full list of publications, please see his <a href="https://scholar.google.com">Google Scholar</a> page.
+      </p>
+      <p>
+        (Recent conferences, journals, etc. could be listed here.)
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Information</h2>
+      <ul>
+        <li>Email: huan@nchu.edu.tw</li>
+        <li>Department: Computer Science & Engineering, National Chung Hsing University</li>
+        <li>Office: (room / building if known)</li>
+        <li>Phone: (extension, if known)</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 AWIN Lab, NCHU | All rights reserved
+  </footer>
 
 </body>
 </html>
